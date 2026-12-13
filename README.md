@@ -1,5 +1,7 @@
 # Sales performance dashboard (Excel)
 
+![Dashboard preview](preview.png)
+
 A sales dashboard built in Excel from three related tables: orders, customers and products. It reports revenue, order completion and payment behaviour across five countries, and it is built so the reader can filter by order month.
 
 **File:** `sales_data.xlsx`
